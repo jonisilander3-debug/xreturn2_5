@@ -1,0 +1,8 @@
+.env
+node_modules
+prisma/migrations
+npm-debug.log*
+.postgres-data
+.pgpass.tmp
+server.stderr.log
+server.stdout.log
